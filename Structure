@@ -1,19 +1,25 @@
 my-project/
 ├── backend/
 │   ├── contracts/
-│   │   ├── MotorcycleInsurancePlatform.sol        # Contrato principal
-│   │   ├── MotorcycleInsuranceManager.sol         # Contrato de gestión de pólizas
-│   │   ├── MotorcycleInsuranceClaims.sol          # Contrato de reclamaciones
-│   │   └── MotorcycleInsuranceEscrow.sol          # Contrato de escrow para pagos
+│   │   ├── MotorcycleInsurancePlatform.sol        # Contrato principal (plataforma de seguros)
+│   │   ├── MotorcycleInsuranceManager.sol         # Contrato de gestión de pólizas de seguro
+│   │   ├── MotorcycleInsuranceClaims.sol          # Contrato de reclamaciones de seguro
+│   │   ├── MotorcycleInsuranceEscrow.sol          # Contrato de escrow para depósitos de seguros
+│   │   ├── MotorcycleInsuranceRefunds.sol         # Contrato de reembolsos de seguros (nuevo)
+│   │   ├── MotorcycleInsurancePlatformAdmin.sol  # Contrato de administración de la plataforma (nuevo)
+│   │   └── MotorcycleInsuranceMarketplace.sol     # Contrato del mercado de pólizas de seguro (nuevo)
 │   ├── migrations/
 │   │   └── 1_deploy_contracts.js                 # Script para migración de contratos
 │   ├── scripts/
-│   │   ├── deploy.js                             # Script de despliegue
+│   │   ├── deploy.js                             # Script de despliegue de contratos
 │   │   └── interact.js                           # Script para interactuar con los contratos
 │   ├── test/
 │   │   ├── MotorcycleInsurancePlatform.test.js   # Pruebas para el contrato principal
-│   │   ├── MotorcycleInsuranceManager.test.js    # Pruebas para el contrato de gestión
-│   │   └── MotorcycleInsuranceClaims.test.js     # Pruebas para las reclamaciones
+│   │   ├── MotorcycleInsuranceManager.test.js    # Pruebas para el contrato de gestión de pólizas
+│   │   ├── MotorcycleInsuranceClaims.test.js     # Pruebas para las reclamaciones
+│   │   ├── MotorcycleInsuranceRefunds.test.js    # Pruebas para el contrato de reembolsos
+│   │   ├── MotorcycleInsurancePlatformAdmin.test.js # Pruebas para el contrato de administración
+│   │   └── MotorcycleInsuranceMarketplace.test.js # Pruebas para el contrato de mercado
 │   ├── truffle-config.js                         # Configuración para Truffle
 │   └── .env                                      # Variables de entorno (e.g., clave privada, infura)
 │
@@ -27,6 +33,7 @@ my-project/
 │   │   │   ├── MotorcycleForm.js                # Formulario para registrar motocicleta
 │   │   │   ├── InsuranceForm.js                 # Formulario para crear una póliza
 │   │   │   ├── ClaimForm.js                     # Formulario para crear una reclamación
+│   │   │   ├── RefundForm.js                    # Formulario para solicitudes de reembolsos
 │   │   │   └── ClaimList.js                     # Lista de reclamaciones activas
 │   │   ├── App.js                               # Componente principal de la aplicación
 │   │   ├── web3.js                              # Configuración y conexión con Web3.js
@@ -34,10 +41,10 @@ my-project/
 │   │   └── styles/
 │   │       ├── App.css                          # Estilos generales de la aplicación
 │   │       ├── Navbar.css                       # Estilos de la barra de navegación
-│   │       └── Form.css                         # Estilos para los formularios
+│   │       ├── Form.css                         # Estilos para los formularios
+│   │       └── Refund.css                       # Estilos para el formulario de reembolsos
 │   ├── package.json                             # Dependencias y scripts del frontend
 │   └── .env                                     # Variables de entorno del frontend (por ejemplo, el contrato de dirección)
 │
 ├── .gitignore                                    # Archivos y carpetas a ignorar en el repositorio
 └── README.md                                     # Documentación del proyecto
-
