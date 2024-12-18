@@ -1,12 +1,43 @@
-/project-root
+my-project/
+├── backend/
+│   ├── contracts/
+│   │   ├── MotorcycleInsurancePlatform.sol        # Contrato principal
+│   │   ├── MotorcycleInsuranceManager.sol         # Contrato de gestión de pólizas
+│   │   ├── MotorcycleInsuranceClaims.sol          # Contrato de reclamaciones
+│   │   └── MotorcycleInsuranceEscrow.sol          # Contrato de escrow para pagos
+│   ├── migrations/
+│   │   └── 1_deploy_contracts.js                 # Script para migración de contratos
+│   ├── scripts/
+│   │   ├── deploy.js                             # Script de despliegue
+│   │   └── interact.js                           # Script para interactuar con los contratos
+│   ├── test/
+│   │   ├── MotorcycleInsurancePlatform.test.js   # Pruebas para el contrato principal
+│   │   ├── MotorcycleInsuranceManager.test.js    # Pruebas para el contrato de gestión
+│   │   └── MotorcycleInsuranceClaims.test.js     # Pruebas para las reclamaciones
+│   ├── truffle-config.js                         # Configuración para Truffle
+│   └── .env                                      # Variables de entorno (e.g., clave privada, infura)
 │
-├── /assets                # Imágenes, íconos y otros recursos estáticos
-├── /contracts             # Archivos ABI de los contratos
-├── /js                    # Lógica JavaScript
-│   ├── web3.js            # Inicialización de Web3.js
-│   ├── contractInteractions.js # Interacciones con contratos
-│   └── app.js             # Lógica de la DApp
-├── /css                   # Estilos (CSS)
-│   └── style.css
-├── index.html             # Página principal
-└── package.json           # Archivos del proyecto (si usas npm)
+├── frontend/
+│   ├── public/
+│   │   ├── index.html                            # Página principal del frontend
+│   │   ├── favicon.ico                          # Ícono de la aplicación
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Navbar.js                        # Componente para la barra de navegación
+│   │   │   ├── MotorcycleForm.js                # Formulario para registrar motocicleta
+│   │   │   ├── InsuranceForm.js                 # Formulario para crear una póliza
+│   │   │   ├── ClaimForm.js                     # Formulario para crear una reclamación
+│   │   │   └── ClaimList.js                     # Lista de reclamaciones activas
+│   │   ├── App.js                               # Componente principal de la aplicación
+│   │   ├── web3.js                              # Configuración y conexión con Web3.js
+│   │   ├── contractInteractions.js              # Interacciones con contratos inteligentes
+│   │   └── styles/
+│   │       ├── App.css                          # Estilos generales de la aplicación
+│   │       ├── Navbar.css                       # Estilos de la barra de navegación
+│   │       └── Form.css                         # Estilos para los formularios
+│   ├── package.json                             # Dependencias y scripts del frontend
+│   └── .env                                     # Variables de entorno del frontend (por ejemplo, el contrato de dirección)
+│
+├── .gitignore                                    # Archivos y carpetas a ignorar en el repositorio
+└── README.md                                     # Documentación del proyecto
+
