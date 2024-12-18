@@ -1,0 +1,12 @@
+/project-root
+│
+├── /assets                # Imágenes, íconos y otros recursos estáticos
+├── /contracts             # Archivos ABI de los contratos
+├── /js                    # Lógica JavaScript
+│   ├── web3.js            # Inicialización de Web3.js
+│   ├── contractInteractions.js # Interacciones con contratos
+│   └── app.js             # Lógica de la DApp
+├── /css                   # Estilos (CSS)
+│   └── style.css
+├── index.html             # Página principal
+└── package.json           # Archivos del proyecto (si usas npm)
